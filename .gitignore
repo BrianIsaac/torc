@@ -1,0 +1,37 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Build
+build/
+*.apk
+*.aab
+*.class
+
+# Gradle
+.gradle/
+local.properties
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code
+.claude/
+
+# Models (too large for git)
+*.litertlm
+*.gguf
+*.bin
+*.safetensors
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment
+.env
+.env.local
